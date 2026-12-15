@@ -1,0 +1,42 @@
+project:
+  name: "AIC354-CTG-Reproduction"
+  group: "Group 03"
+  random_seeds: [42, 7, 13, 21, 99, 101, 202, 303, 404, 505]
+  n_folds: 10
+
+dataset:
+  raw_path: "data/CTG.xls"
+  sheet_name: "Raw Data"
+  target_col: "NSP"
+  leakage_col: "CLASS"
+  expected_rows: 2126
+  feature_cols:
+    - "LB"
+    - "AC"
+    - "FM"
+    - "UC"
+    - "DL"
+    - "DS"
+    - "DP"
+    - "ASTV"
+    - "MSTV"
+    - "ALTV"
+    - "MLTV"
+    - "Width"
+    - "Min"
+    - "Max"
+    - "Nmax"
+    - "Nzeros"
+    - "Mode"
+    - "Mean"
+    - "Median"
+    - "Variance"
+    - "Tendency"
+
+paper_hyperparameters:
+  learning_rates: [0.0005, 0.001, 0.005, 0.01, 0.1, 0.15, 0.2, 0.25, 0.3]
+  optimal_lr: 0.1
+  hidden_nodes: 19
+  momentum: 0.2
+  batch_size: 100
+  epochs: 500
