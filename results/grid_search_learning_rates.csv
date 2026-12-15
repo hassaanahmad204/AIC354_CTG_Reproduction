@@ -1,0 +1,19 @@
+protocol,seed,learning_rate,accuracy_pct,weighted_precision,weighted_recall,weighted_f1,macro_f1
+Protocol_A1_True_SLP (0 Hidden),42,0.0005,87.206,0.8744,0.8721,0.873,0.7518
+Protocol_A2_Table2_MLP (19 Hidden),42,0.0005,77.8457,0.606,0.7785,0.6815,0.2918
+Protocol_A1_True_SLP (0 Hidden),42,0.001,86.5005,0.8623,0.865,0.8633,0.7324
+Protocol_A2_Table2_MLP (19 Hidden),42,0.001,77.8457,0.606,0.7785,0.6815,0.2918
+Protocol_A1_True_SLP (0 Hidden),42,0.005,86.3123,0.8572,0.8631,0.8587,0.7272
+Protocol_A2_Table2_MLP (19 Hidden),42,0.005,83.2079,0.8191,0.8321,0.8039,0.5863
+Protocol_A1_True_SLP (0 Hidden),42,0.01,86.8768,0.8654,0.8688,0.8666,0.7444
+Protocol_A2_Table2_MLP (19 Hidden),42,0.01,87.6294,0.8677,0.8763,0.8683,0.7316
+Protocol_A1_True_SLP (0 Hidden),42,0.1,86.8768,0.8635,0.8688,0.865,0.7377
+Protocol_A2_Table2_MLP (19 Hidden),42,0.1,89.0875,0.8863,0.8909,0.8881,0.7904
+Protocol_A1_True_SLP (0 Hidden),42,0.15,86.8768,0.8635,0.8688,0.865,0.7377
+Protocol_A2_Table2_MLP (19 Hidden),42,0.15,88.7582,0.8796,0.8876,0.8818,0.7788
+Protocol_A1_True_SLP (0 Hidden),42,0.2,86.8768,0.8641,0.8688,0.8654,0.7398
+Protocol_A2_Table2_MLP (19 Hidden),42,0.2,89.2286,0.8862,0.8923,0.888,0.7898
+Protocol_A1_True_SLP (0 Hidden),42,0.25,86.8768,0.8641,0.8688,0.8654,0.7398
+Protocol_A2_Table2_MLP (19 Hidden),42,0.25,89.746,0.8909,0.8975,0.8928,0.7972
+Protocol_A1_True_SLP (0 Hidden),42,0.3,86.8768,0.8641,0.8688,0.8654,0.7398
+Protocol_A2_Table2_MLP (19 Hidden),42,0.3,89.4638,0.8879,0.8946,0.89,0.7891
