@@ -1,0 +1,6 @@
+experiment,scaler,drop_duplicates,include_CLASS_leakage,n_samples,n_features,accuracy_pct,weighted_precision,weighted_recall,weighted_f1,macro_f1
+1_Scaling_Raw,raw,False,False,2126,21,77.8457,0.606,0.7785,0.6815,0.2918
+1_Scaling_StandardScaler,standard,False,False,2126,21,91.7215,0.9177,0.9172,0.9172,0.8386
+1_Scaling_MinMax_-1_1 (Baseline),minmax_-1_1,False,False,2126,21,89.0875,0.8863,0.8909,0.8881,0.7904
+2_Duplicates_Dropped,minmax_-1_1,True,False,2112,21,87.1686,0.8792,0.8717,0.8748,0.7775
+3_Leakage_CLASS_Included,minmax_-1_1,False,True,2126,22,95.6256,0.9556,0.9563,0.9556,0.8917
